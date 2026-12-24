@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+*backup*/
+*.sql
+*.dump
+*.zip
+data/

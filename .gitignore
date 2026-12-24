@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+data/
+sentinel
+sentinel.exe
+*backup*/
+*.sql
+*.dump
+*.zip
+*.log
